@@ -19,6 +19,9 @@ class Solution {
             i++;
             j++;
             max=Math.max(max,count);
+            if(max==k){
+                return max;
+            }
         }
         return max;
     }
